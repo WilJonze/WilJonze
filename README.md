@@ -1,54 +1,104 @@
+<div align="center">
 
-![](https://github.com/WilJonze/WilJonze/blob/main/banner2.png)
+<img src="./banner.png" alt="Pixel-art twilight sky over a mountain lake" width="100%" />
 
-<h1 align="center">
- ✨William Berry || Lets be friends!✨
-</h1>
+# William Berry
 
-### Committed on becoming a Full Stack Developer by the end of 2023
+*“I'm about to run to Costco, do you want me to pick up something for you?”*
 
+Software, web, and mobile developer from **Louisville, KY** who learns by building — crafting thoughtful apps, native Android tooling, and AI-assisted workflows on Linux.
 
+<p>
+  <a href="https://www.linkedin.com/in/wberry264/">
+    <img src="https://img.shields.io/badge/LinkedIn-William%20Berry-1A1033?style=for-the-badge&logo=linkedin&logoColor=C084FC&labelColor=0F0A1F" alt="LinkedIn" />
+  </a>
+  <a href="https://www.threads.net/@willjonze">
+    <img src="https://img.shields.io/badge/Threads-%40willjonze-1A1033?style=for-the-badge&logo=threads&logoColor=C084FC&labelColor=0F0A1F" alt="Threads" />
+  </a>
+</p>
 
-Im a growing **Web Developer** from Louisville, KY. Im currently working on building skills in **JS, React, and Node.JS!** I am commited to being a **Full Stack Developer** by the end of 2023. I learn by doing, and im always looking for a fun new project to work on! I dont have all the answers, but I'm one hell of a googler. 
+</div>
 
-Thanks for taking a look at my Github page! If you ever notice any code that could be written better or if you have any questions reach out!
+---
 
-<h2 align="center">
- :computer: My Tech Stack
- </h2>
- 
-<h2 align="center">
+## Featured Projects
 
- ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
- ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
- ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F)
- ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
- ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+<table>
+  <tr>
+    <td width="190" align="center" valign="middle">
+      <a href="https://github.com/WilJonze/atelier-art-wallpapers">
+        <img src="./assets/atelier-preview.png" alt="Atelier Fine Art Wallpaper Preview" width="160" />
+      </a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/WilJonze/atelier-art-wallpapers">Atelier — Daily Fine Art Wallpapers</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Status-Work%20in%20Progress%20%E2%86%92%20Google%20Play-D4AF6A?style=flat-square&labelColor=141419" alt="Work in Progress toward Google Play" />
+      </p>
+      <p>
+        Inspired by Google's long-unupdated Arts &amp; Culture background widget, <strong>Atelier</strong> is an Android-first mobile app that automatically refreshes your Home and Lock screen each morning with ultra-high-resolution, public-domain masterpieces from the <strong>Art Institute of Chicago</strong>, <strong>Cleveland Museum of Art</strong>, and <strong>The Met</strong>.
+      </p>
+      <p>
+        Features three native framing styles (<strong>Full Bleed</strong>, <strong>Museum Matte</strong>, and <strong>Ambient Blur</strong>), a live lock-screen clock preview, and a custom Kotlin Expo module built on Android <code>WallpaperManager</code> and <code>WorkManager</code>.
+      </p>
+      <p>
+        <code>TypeScript</code> · <code>React Native</code> · <code>Expo</code> · <code>Kotlin</code> · <code>Android</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="190" align="center" valign="middle">
+      <a href="https://github.com/WilJonze/TTRPG-skills">
+        <img src="https://img.shields.io/badge/TTRPG-GM%20Co--Pilot-6D28D9?style=for-the-badge&labelColor=141026" alt="TTRPG Skills" />
+      </a>
+      <br /><br />
+      <sub><em>Obsidian Vault +<br />AI Agent Skills</em></sub>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/WilJonze/TTRPG-skills">TTRPG Skills — GM Prep Co-Pilot</a></h3>
+      <p>
+        A collection of modular AI agent skills for structured, system-flexible tabletop RPG campaign prep. Scaffolds an Obsidian-ready campaign workspace complete with a GM Dashboard, faction clocks, custom tabletop CSS callouts, and an integrated Initiative Tracker plugin.
+      </p>
+      <p>
+        Includes dedicated workflow skills for ingesting sourcebooks, structuring lore, prepping sessions, and archiving campaign history (<code>sourcebook-ingestor</code>, <code>source-structurer</code>, <code>plot-architect</code>, <code>session-archivist</code>).
+      </p>
+      <p>
+        <code>AI Agent Skills</code> · <code>Obsidian</code> · <code>Markdown</code> · <code>JavaScript</code> · <code>CSS</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+**Languages & Frameworks**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-1B1F23?style=for-the-badge&logo=expo&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Tools & Environment**
+
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-</a>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)
 
-<h2 align="center">:bar_chart:  Stats and Metrics :chart_with_upwards_trend:</h2>  
+</div>
 
-<h2 align="center">
- 
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=WilJonze&theme=violet-punch)](https://git.io/streak-stats)
- 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=WilJonze&langs_count=8&layout=compact&theme=midnight-purple=PAT_1)](https://github.com/anuraghazra/github-readme-stats)
+---
 
- 
-![](https://komarev.com/ghpvc/?username=WilJonze&style=for-the-badge&color=blueviolet)
-
-<!--
-**WilJonze/WilJonze** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <sub>Thanks for stopping by! If you spot something cool, have feedback on a project, or just want to say hi — reach out on <a href="https://www.linkedin.com/in/wberry264/">LinkedIn</a> or <a href="https://www.threads.net/@willjonze">Threads</a>.</sub>
+</div>
