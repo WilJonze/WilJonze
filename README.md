@@ -2,9 +2,9 @@
 
 <img src="./banner.png" alt="Pixel-art twilight sky over a mountain lake" width="100%" />
 
-# William Berry
+# William
 
-*“I'm about to run to Costco, do you want me to pick up something for you?”*
+## *“I'm about to run to Costco, do you want me to pick up something for you?”*
 
 Software, web, and mobile developer from **Louisville, KY** who learns by building — crafting thoughtful apps, native Android tooling, and AI-assisted workflows on Linux.
 
